@@ -1,0 +1,3 @@
+controllers:
+  template_controller:
+    type: ros_controller_template/TemplateController

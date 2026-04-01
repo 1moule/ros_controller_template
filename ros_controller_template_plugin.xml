@@ -1,0 +1,11 @@
+<library path="lib/libros_controller_template">
+
+    <class name="ros_controller_template/TemplateController"
+           type="ros_controller_template::TemplateController"
+           base_class_type="controller_interface::ControllerBase">
+        <description>
+            This is template controller for ros_control.
+        </description>
+    </class>
+
+</library>

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<package format="2">
+    <name>ros_controller_template</name>
+    <version>0.0.0</version>
+    <description>The ros_controller_template package</description>
+    <maintainer email="guanlin@todo.todo">guanlin</maintainer>
+    <license>TODO</license>
+
+    <!-- buildtool_depend: dependencies of the build process -->
+    <buildtool_depend>catkin</buildtool_depend>
+
+    <!-- depend: build, export, and execution dependency -->
+    <depend>roscpp</depend>
+    <depend>hardware_interface</depend>
+    <depend>controller_interface</depend>
+
+    <export>
+        <controller_interface plugin="${prefix}/ros_controller_template_plugin.xml"/>
+    </export>
+
+</package>
